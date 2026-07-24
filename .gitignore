@@ -1,0 +1,17 @@
+# Moi truong ao
+.venv/
+
+# Cau hinh chua Token bao mat
+.env
+
+# Tep da phuong tien tam thoi va ket qua CSV lon
+outputs/*.mp4
+outputs/*.wav
+outputs/*.csv
+!outputs/evaluation_metrics.png
+
+# Bo nho dem Python
+__pycache__/
+src/__pycache__/
+src/video/__pycache__/
+src/audio/__pycache__/
